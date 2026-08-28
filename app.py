@@ -21,7 +21,7 @@ ENDERECO_USDT = '0x44cab4df7F829C75C4CC5237B92FF08170c69bDC'
 ENDERECO_ETH = '0x44cab4df7F829C75C4CC5237B92FF08170c69bDC'
 DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1542613822433529917/CLd6jzlcbJAQEpnpD7r-Nv_Nbs0Ms311nSMyqnWzuMG7PgLoSoV8Z-quMmwksfprSA5t'
 
-DB_NAME = '/data/data/com.termux/files/home/gorrila_bot/loja.db'
+DB_NAME = 'loja.db'
 
 # ---------- Banco de dados ----------
 def init_db():
